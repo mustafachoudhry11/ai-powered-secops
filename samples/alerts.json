@@ -1,0 +1,45 @@
+[
+  {
+    "id": "SEC-1001",
+    "title": "Successful sign-in after repeated failures",
+    "category": "Identity",
+    "severity": "high",
+    "description": "A fictional user account records repeated failed sign-ins followed by a successful sign-in.",
+    "indicators": [
+      "multiple_failed_logins",
+      "success_after_failures",
+      "unusual_location"
+    ]
+  },
+  {
+    "id": "SEC-1002",
+    "title": "Suspicious PowerShell execution",
+    "category": "Endpoint",
+    "severity": "medium",
+    "description": "A synthetic endpoint alert reports an encoded PowerShell command requiring analyst validation.",
+    "indicators": [
+      "suspicious_process"
+    ]
+  },
+  {
+    "id": "SEC-1003",
+    "title": "Malware detection on workstation",
+    "category": "Malware",
+    "severity": "high",
+    "description": "A fictional endpoint reports a malware detection; verify detection context and endpoint telemetry.",
+    "indicators": [
+      "malware_detection"
+    ]
+  },
+  {
+    "id": "SEC-1004",
+    "title": "Privileged account activity",
+    "category": "Identity",
+    "severity": "low",
+    "description": "A privileged account performs an unusual administrative action outside its normal pattern.",
+    "indicators": [
+      "privileged_account",
+      "unusual_location"
+    ]
+  }
+]\n
